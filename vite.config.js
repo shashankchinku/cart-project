@@ -11,4 +11,9 @@ export default defineConfig({
   preview: {
     port: 5000,
   },
+  build: {
+    sourcemap: false,
+    reportCompressedSize: false, // Skips gzip size calculation, saving RAM & time
+    chunkSizeWarningLimit: 1000,
+  },
 });
